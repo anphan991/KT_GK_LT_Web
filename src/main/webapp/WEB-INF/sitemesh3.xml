@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemesh>
+    <decorator-prefix>/WEB-INF/decorators/</decorator-prefix>
+    <mapping path="/admin/*" name="admin" decorator="admin.jsp"/>
+    <mapping path="/admin" name="adminRoot" decorator="admin.jsp"/>
+    <mapping path="/*" name="user" decorator="user.jsp"/>
+    <mapping path="/assets/*" exclude="true"/>
+    <mapping path="/uploads/*" exclude="true"/>
+</sitemesh>

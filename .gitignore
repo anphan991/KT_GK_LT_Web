@@ -1,0 +1,7 @@
+target/
+bin/
+.classpath
+.settings/org.eclipse.jdt.core.prefs
+*.log
+*.war
+src/main/resources/db.properties
